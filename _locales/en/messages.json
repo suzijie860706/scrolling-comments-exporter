@@ -1,0 +1,51 @@
+{
+  "extName": {
+    "message": "Scrolling Comments Exporter (for Bilibili)"
+  },
+  "extDesc": {
+    "message": "Download a Bilibili video's scrolling comments (danmaku) as a text file, with or without timestamps."
+  },
+  "title": {
+    "message": "Scrolling Comments"
+  },
+  "includeTime": {
+    "message": "Include timestamps"
+  },
+  "download": {
+    "message": "Download comments"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "done": {
+    "message": "Downloaded $ARG$ comments",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "notVideo": {
+    "message": "Open a video page with /video/BV in its address."
+  },
+  "noInfo": {
+    "message": "Could not read the video info. Reload and try again."
+  },
+  "empty": {
+    "message": "No scrolling comments found."
+  },
+  "failed": {
+    "message": "Download failed: $ARG$",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badPage": {
+    "message": "This page is not supported. Switch to a Bilibili video."
+  },
+  "fileSuffix": {
+    "message": "comments"
+  }
+}

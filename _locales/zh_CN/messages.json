@@ -1,0 +1,51 @@
+{
+  "extName": {
+    "message": "弹幕导出（for Bilibili）"
+  },
+  "extDesc": {
+    "message": "将当前 Bilibili 视频的弹幕下载为文本文件，可选择是否包含时间点。"
+  },
+  "title": {
+    "message": "弹幕导出"
+  },
+  "includeTime": {
+    "message": "包含时间点"
+  },
+  "download": {
+    "message": "下载弹幕"
+  },
+  "loading": {
+    "message": "读取中…"
+  },
+  "done": {
+    "message": "已下载 $ARG$ 条弹幕",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "notVideo": {
+    "message": "请在网址含 /video/BV 的视频页使用。"
+  },
+  "noInfo": {
+    "message": "读不到视频信息，请刷新后重试。"
+  },
+  "empty": {
+    "message": "没有获取到任何弹幕。"
+  },
+  "failed": {
+    "message": "下载失败：$ARG$",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badPage": {
+    "message": "此页面无法使用，请切换到 Bilibili 视频页。"
+  },
+  "fileSuffix": {
+    "message": "弹幕"
+  }
+}

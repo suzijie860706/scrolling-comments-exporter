@@ -1,0 +1,51 @@
+{
+  "extName": {
+    "message": "彈幕匯出（for Bilibili）"
+  },
+  "extDesc": {
+    "message": "把目前 Bilibili 影片的彈幕下載成文字檔，可選擇是否包含時間點。"
+  },
+  "title": {
+    "message": "彈幕匯出"
+  },
+  "includeTime": {
+    "message": "包含時間點"
+  },
+  "download": {
+    "message": "下載彈幕"
+  },
+  "loading": {
+    "message": "讀取中…"
+  },
+  "done": {
+    "message": "已下載 $ARG$ 條彈幕",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "notVideo": {
+    "message": "請在網址含 /video/BV 的影片頁使用。"
+  },
+  "noInfo": {
+    "message": "讀不到影片資料，請重新整理後再試。"
+  },
+  "empty": {
+    "message": "沒有抓到任何彈幕。"
+  },
+  "failed": {
+    "message": "下載失敗：$ARG$",
+    "placeholders": {
+      "arg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badPage": {
+    "message": "這個頁面無法使用，請切到 Bilibili 影片頁。"
+  },
+  "fileSuffix": {
+    "message": "彈幕"
+  }
+}
