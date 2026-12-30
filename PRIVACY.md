@@ -1,6 +1,6 @@
 # 隱私權政策 / Privacy Policy
 
-**擴充功能名稱 / Extension Name**：彈幕匯出（for Bilibili） / Scrolling Comments Exporter (for Bilibili)  
+**擴充功能名稱 / Extension Name**：B站彈幕匯出（for Bilibili） / Scrolling Comments Exporter (for Bilibili)  
 **版本 / Version**：1.3.2  
 **最後更新 / Last Updated**：2026-12-28  
 **聯絡方式 / Contact**：[suzijie860706@gmail.com](mailto:suzijie860706@gmail.com)

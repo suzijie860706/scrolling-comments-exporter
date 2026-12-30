@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "彈幕匯出（for Bilibili）"
+    "message": "B站彈幕匯出（for Bilibili）"
   },
   "extDesc": {
     "message": "把目前 Bilibili 影片的彈幕下載成文字檔，可選擇是否包含時間點。"

@@ -1,4 +1,4 @@
-# 彈幕匯出（for Bilibili） / Scrolling Comments Exporter (for Bilibili)
+# B站彈幕匯出（for Bilibili） / Scrolling Comments Exporter (for Bilibili)
 
 一個輕量、重視隱私的 Chrome 擴充功能，可將目前 Bilibili 影片的彈幕下載為 `.txt` 文字檔，並可自由選擇是否包含時間點。
 

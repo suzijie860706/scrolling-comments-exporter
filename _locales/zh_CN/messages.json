@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "弹幕导出（for Bilibili）"
+    "message": "B站弹幕导出（for Bilibili）"
   },
   "extDesc": {
     "message": "将当前 Bilibili 视频的弹幕下载为文本文件，可选择是否包含时间点。"
