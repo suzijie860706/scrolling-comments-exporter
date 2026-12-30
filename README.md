@@ -4,7 +4,7 @@
 
 A lightweight, privacy-focused Chrome extension that exports scrolling comments (danmaku) from the current Bilibili video as a `.txt` file, with optional timestamps.
 
-- **版本 / Version**：`1.3.2`
+- **版本 / Version**：`1.3.3`
 - **隱私權政策 / Privacy Policy**：[PRIVACY.md](PRIVACY.md)
 - **聯絡方式 / Contact**：[suzijie860706@gmail.com](mailto:suzijie860706@gmail.com)
 
